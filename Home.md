@@ -1,6 +1,11 @@
 Welcome to the RotationToolbox_Learning wiki!
 Just a place to collect usefull code snippets and links to good articles and youtube videos!
 
+## Gimbal lock
+Why care? 
+The problem is described well here:
+* https://www.youtube.com/watch?v=zc8b2Jo7mno
+We could avoid this problem using  quatarions
 
 ## Usefull youtube links
 ### Quatarions:
@@ -14,8 +19,7 @@ https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annot
 * Calculating a example
 https://www.youtube.com/watch?v=8gST0He4sdE
 
-## Quatarions:
-we use them to avoid Gimbal lock.
+## Representation of "Coordinate systems"
 
 ### Rotation quatarion
 * Axis of spin --> "Unit vector"
