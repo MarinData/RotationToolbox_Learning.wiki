@@ -1,6 +1,6 @@
 Welcome to the RotationToolbox_Learning wiki!
 Just a place to collect usefull code snippets and links to good articles and youtube videos!
-
+````
 ## Gimbal lock
 Why care? 
 The problem is described well here:
@@ -20,6 +20,8 @@ https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annot
 * Calculating a example
 https://www.youtube.com/watch?v=8gST0He4sdE
 
+           <sudo apt-get install>
+
 ## Representation of "Coordinate systems"
 
 ### Rotation quatarion
@@ -30,4 +32,3 @@ https://www.youtube.com/watch?v=8gST0He4sdE
 * described with X,Y,Z from origio(0,0,0)
 * Uses euler angles to describe rotation
 * Should be converted from degrees to radians before one would convert to quatarions. 
-
