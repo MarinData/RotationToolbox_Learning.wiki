@@ -14,10 +14,12 @@ https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annot
 
 ## Quatarions:
 we use them to avoid Gimbal lock.
+
 ### Rotation quatarion
 * Axis of spin --> "Unit vector"
 * Angle of spin --> "Alpha"
+
 ### Point in 3D space
-described with X,Y,Z from origio(0,0,0)
+* described with X,Y,Z from origio(0,0,0)
 
 
