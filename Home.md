@@ -8,8 +8,6 @@ The problem is described well here:
 We could avoid this problem using  quatarions  
 This also explains why ROV should calculate its euler angles in the order Y-->X-->Z
 
-    `sudo apt get`
-
 ## Usefull youtube links
 ### Quatarions:
 https://www.youtube.com/watch?v=KdW9ALJMk7s
