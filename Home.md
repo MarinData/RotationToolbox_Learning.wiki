@@ -28,5 +28,6 @@ https://www.youtube.com/watch?v=8gST0He4sdE
 
 ### Point in 3D space
 * described with X,Y,Z from origio(0,0,0)
-
+* Uses euler angles to describe rotation
+* Should be converted from degrees to radians before one would convert to quatarions. 
 
