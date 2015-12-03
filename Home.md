@@ -4,8 +4,9 @@ Just a place to collect usefull code snippets and links to good articles and you
 ## Gimbal lock
 Why care? 
 The problem is described well here:
-* https://www.youtube.com/watch?v=zc8b2Jo7mno
-We could avoid this problem using  quatarions
+* https://www.youtube.com/watch?v=zc8b2Jo7mno  
+We could avoid this problem using  quatarions  
+This also explains why ROV should calculate its euler angles in the order Y-->X-->Z
 
 ## Usefull youtube links
 ### Quatarions:
