@@ -20,7 +20,6 @@ https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annot
 * Calculating a example
 https://www.youtube.com/watch?v=8gST0He4sdE
 
-           <sudo apt-get install>
 
 ## Representation of "Coordinate systems"
 
