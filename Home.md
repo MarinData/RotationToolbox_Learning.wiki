@@ -1,6 +1,6 @@
 Welcome to the RotationToolbox_Learning wiki!
 Just a place to collect usefull code snippets and links to good articles and youtube videos!
-````
+
 ## Gimbal lock
 Why care? 
 The problem is described well here:
