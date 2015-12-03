@@ -11,6 +11,8 @@ https://www.youtube.com/watch?v=KdW9ALJMk7s
 https://www.youtube.com/watch?v=gS6TfWUv97I&feature=iv&src_vid=KdW9ALJMk7s&annotation_id=annotation_290160
 * Example on quatarions:
 https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annotation_id=annotation_737442
+* Calculating a example
+https://www.youtube.com/watch?v=8gST0He4sdE
 
 ## Quatarions:
 we use them to avoid Gimbal lock.
