@@ -1,0 +1,15 @@
+Welcome to the RotationToolbox_Learning wiki!
+Just a place to collect usefull code snippets and links to good articles and youtube videos!
+
+
+Usefull youtube links
+Quatarions:
+https://www.youtube.com/watch?v=KdW9ALJMk7s
+Lattice multiplication
+intro:
+https://www.youtube.com/watch?v=gS6TfWUv97I&feature=iv&src_vid=KdW9ALJMk7s&annotation_id=annotation_290160
+Example on quatarions:
+https://www.youtube.com/watch?v=tf7mpLG48Wk&feature=iv&src_vid=KdW9ALJMk7s&annotation_id=annotation_737442
+
+Quatarions:
+we use them to avoid Gimbal lock.
